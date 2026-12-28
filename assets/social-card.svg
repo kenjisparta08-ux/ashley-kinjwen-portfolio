@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#101c33"/>
+  <path d="M0 0h1200v630H0z" fill="url(#g)" opacity=".8"/>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c33"/><stop offset="1" stop-color="#1b3853"/></linearGradient></defs>
+  <g fill="none" stroke="#a7d8ed" opacity=".14"><circle cx="930" cy="315" r="245"/><circle cx="930" cy="315" r="188"/><circle cx="930" cy="315" r="130"/></g>
+  <text x="90" y="106" fill="#a7d8ed" font-family="Arial,sans-serif" font-size="24" letter-spacing="7">STATISTICS · RESEARCH · DATA</text>
+  <text x="84" y="278" fill="#f7f7f4" font-family="Georgia,serif" font-size="92">Ashley Kinjwen</text>
+  <text x="90" y="354" fill="#c6d1de" font-family="Arial,sans-serif" font-size="31">Statistics with Information Technology Student</text>
+  <text x="90" y="418" fill="#c6d1de" font-family="Arial,sans-serif" font-size="26">Kenya · Aspiring Data Analyst &amp; Research Analyst</text>
+  <rect x="90" y="492" width="8" height="48" rx="4" fill="#6ec1e3"/>
+  <text x="119" y="526" fill="#d5e0ea" font-family="Arial,sans-serif" font-size="21">Turning data into understanding.</text>
+</svg>

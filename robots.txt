@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kenjisparta08-ux.github.io/ashley-kinjwen-portfolio/sitemap.xml
